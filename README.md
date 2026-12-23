@@ -1,31 +1,58 @@
-# Time sheet Studio · 律表助手
+# Time Sheet Studio · 律表助手
+
+[**⬇ Download for Windows (x64)**](https://github.com/gawu-dot/timesheet-studio-releases/releases/latest)
+
+[简体中文](#简体中文) · [日本語](#日本語) · [English](#english)
+
+---
+
+## 简体中文
 
 面向动画原画的 Windows 律表工具。可从 CLIP STUDIO PAINT 工程读取时间轴，也可新建手写律表。
 
-在 [Releases](https://github.com/gawu-dot/timesheet-studio-releases/releases) 下载 Windows x64 ZIP。完整解压后，双击 `ClipDesk5.exe`。`.sig` 文件用于软件核验更新，不用手动打开。
+### 下载与使用
 
-发行包的 EXE 尚未使用 Windows 代码签名，首次运行可能遇到 SmartScreen 提示。请以此仓库的发布页为下载来源。
+1. 从 [Releases](https://github.com/gawu-dot/timesheet-studio-releases/releases) 下载 `TimeSheetStudio-x64.zip`。
+2. 完整解压后，双击 `ClipDesk5.exe`。
+3. `.sig` 文件用于软件更新验证，无需手动下载或打开。
 
-软件随附素材均由ai生成
+> **注意：** EXE 尚未使用 Windows 代码签名，首次运行可能出现 SmartScreen 提示。请从本仓库的发布页下载。
 
-开发：GAWU · 贡献者：TOMATO
+软件随附素材均由 AI 生成。
+
+---
+
+## 日本語
 
 アニメーション原画制作向けの Windows 用タイムシート作成ツールです。CLIP STUDIO PAINT の作品ファイルからタイムラインを読み込めるほか、手書きのタイムシートも新規作成できます。
 
-Releases (https://github.com/gawu-dot/timesheet-studio-releases/releases) から Windows x64 版の ZIP ファイルをダウンロードし、すべて展開してから ClipDesk5.exe をダブルクリックしてください。.sig ファイルはアップデートの検証用ですので、手動で開く必要はありません。
+### ダウンロード・使い方
 
-配布版の EXE は Windows のコード署名を行っていないため、初回起動時に SmartScreen の警告が表示される場合があります。ダウンロードは本リポジトリのリリースページから行ってください。
+1. [Releases](https://github.com/gawu-dot/timesheet-studio-releases/releases) から `TimeSheetStudio-x64.zip` をダウンロードしてください。
+2. すべて展開してから `ClipDesk5.exe` をダブルクリックしてください。
+3. `.sig` ファイルはアップデートの検証用です。手動でダウンロードしたり開いたりする必要はありません。
+
+> **注意：** EXE は Windows のコード署名を行っていないため、初回起動時に SmartScreen の警告が表示される場合があります。本リポジトリのリリースページからダウンロードしてください。
 
 ソフトウェアに付属する素材はすべて AI によって生成されています。
 
-開発：GAWU · コード貢献者：TOMATO
+---
 
-A Windows time sheet tool for animation key artists. It can import timelines from CLIP STUDIO PAINT project files and also supports creating and filling out time sheets manually.
+## English
 
-Download the Windows x64 ZIP file from Releases (https://github.com/gawu-dot/timesheet-studio-releases/releases). Extract all files and double-click ClipDesk5.exe to launch the application. The .sig file is used to verify software updates and does not need to be opened manually.
+A Windows time sheet tool for key animators. Import timelines from CLIP STUDIO PAINT project files or create and fill out time sheets manually.
 
-The distributed EXE has not been code-signed for Windows, so a SmartScreen warning may appear on first launch. Please download the application from this repository's Releases page.
+### Download & usage
+
+1. Download `TimeSheetStudio-x64.zip` from [Releases](https://github.com/gawu-dot/timesheet-studio-releases/releases).
+2. Extract all files, then double-click `ClipDesk5.exe`.
+3. The `.sig` file is used to verify software updates. No manual download or opening is required.
+
+> **Note:** The EXE is not code-signed for Windows, so SmartScreen may display a warning on first launch. Please download the app from this repository's Releases page.
 
 All assets bundled with the software are AI-generated.
 
-Developer: GAWU · Code Contributor: TOMATO
+---
+
+**Developer / 開発 / 开发：** GAWU  
+**Code Contributor / コード貢献者 / 代码贡献者：** TOMATO
