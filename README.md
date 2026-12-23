@@ -4,6 +4,10 @@
 
 [简体中文](#简体中文) · [日本語](#日本語) · [English](#english)
 
+![Time Sheet Studio home screen](assets/timesheet-studio-home.png)
+
+![Time Sheet Studio editor](assets/timesheet-studio-editor.png)
+
 ---
 
 ## 简体中文
